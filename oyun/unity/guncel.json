@@ -1,7 +1,7 @@
 {
   "surum": 2,
   "en_az": 0,
-  "apk": "https://drive.google.com/drive/folders/1CroH_TFeoq49vbOZJC6fsEHoLcQMsHA5",
+  "apk": "https://github.com/tysagman/toprak-oyun/releases/download/unity-apk/ToprakMirasi-unity.apk",
   "notlar": {
     "tr": "Yeni sürüm: akan dere, daha güvenli kayıt (yarım kalan kayıt geri gelir), kapı geçişinde siyah ekran ve inişte engele gömülme düzeltmeleri.",
     "en": "New version: flowing creek, safer saves (an interrupted save is recovered), fixes for black screen at doors and getting stuck in obstacles when dismounting."
