@@ -1,7 +1,7 @@
 {
   "surum": 3,
   "en_az": 0,
-  "apk": "https://github.com/tysagman/toprak-oyun/releases/download/unity-apk/ToprakMirasi-unity-yeni.apk",
+  "apk": "https://github.com/tysagman/toprak-oyun/releases/download/unity-apk/ToprakMirasi-unity.apk",
   "notlar": {
     "tr": "Yeni sürüm: meyveler ağacın üstünde, çift otobüs durağı kalktı ve duraklar yola bakıyor, yanından geçerken kaybolan ot, ağaç ve araçlar düzeldi, metinler ve faiz oranları artık uzaktan güncellenebiliyor.",
     "en": "New version: fruit sits on the trees, duplicate bus stops removed and stops face the road, grass, trees and vehicles no longer vanish as you pass, texts and interest rates can now be updated remotely."
