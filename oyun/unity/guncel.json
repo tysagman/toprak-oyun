@@ -6,6 +6,13 @@
     "tr": "Yeni sürüm: meyveler ağacın üstünde, çift otobüs durağı kalktı ve duraklar yola bakıyor, yanından geçerken kaybolan ot, ağaç ve araçlar düzeldi, metinler ve faiz oranları artık uzaktan güncellenebiliyor.",
     "en": "New version: fruit sits on the trees, duplicate bus stops removed and stops face the road, grass, trees and vehicles no longer vanish as you pass, texts and interest rates can now be updated remotely."
   },
+  "kod": {
+    "surum": 1,
+    "url": "https://tysagman.github.io/toprak-oyun/oyun/unity/kod/ToprakOyun_1.dll.bytes",
+    "md5": "581f9228eae0ad316623df13aa762881",
+    "en_az_apk": 10112,
+    "en_cok_apk": 10112
+  },
   "ayar": {
     "reklam_kapali_bitis": "2027-01-17",
     "reklam_test_cihaz": "",
