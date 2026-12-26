@@ -5,13 +5,13 @@ section{background:var(--k);border:1px solid var(--c);border-radius:14px;padding
 a{color:var(--v);font-weight:600}ul{margin:0;padding-left:1.2em}li{margin:4px 0}.not{color:var(--s);font-size:.92rem}</style></head><body><main>
 <h1>Tasami Admin</h1><p class="alt">Toprağın Mirası · yönetim</p>
 <section><h2>Oyunun durumu</h2><dl><dt>Yeni oyun (Google Play)</dt><dd id="uni">…</dd><dt>Oyun içi güncelleme numarası</dt><dd id="gun">…</dd><dt>Eski web sürümü</dt><dd id="web">…</dd></dl></section>
-<section><h2>Oyuncular</h2><p>Oyun artık tek kişilik. Oyuncu kayıtları yalnız kendi telefonlarında, bu yüzden burada oyuncu listesi, mesaj, şikâyet ve hediye bölümü yok.</p><p class="not">Eski hesaplardaki kayıtlar, yeni oyun herkese açıldıktan 7 gün sonra silinecek.</p></section>
+<section><h2>Oyuncular</h2><p>Oyun artık tek kişilik. Oyuncu kayıtları yalnız kendi telefonlarında, bu yüzden burada oyuncu listesi, mesaj, şikâyet ve hediye bölümü yok.</p><p class="not">Eski hesaplardaki kayıtlar, yeni oyuna eksiksiz taşındığı doğrulandıktan 7 gün sonra silinecek.</p></section>
 <section><h2>Bağlantılar</h2><ul><li><a href="https://play.google.com/console" rel="noopener">Google Play Console</a>: yorumlar, indirme sayısı, çökmeler</li><li><a href="https://play.google.com/store/apps/details?id=com.tasami.topraginmirasi" rel="noopener">Oyunun Google Play sayfası</a></li><li><a href="https://tasami.com.tr/">tasami.com.tr</a></li><li><a href="gizlilik.html">Gizlilik politikası</a></li></ul></section>
 <section><h2>Son güncellemeler</h2><ul id="deg"><li>…</li></ul></section>
 <p class="not">Telefondaki eski admin uygulamasını kaldırabilirsin; artık bildirim getirmez.</p></main>
 <script>
 const $=i=>document.getElementById(i),al=u=>fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}),yaz=(i,t)=>{$(i).textContent=t};
-al("version.json").then(j=>{yaz("web","yapı "+j.v);yaz("uni",j.uni?"Yayında":"Henüz açılmadı")}).catch(()=>{yaz("web","okunamadı");yaz("uni","okunamadı")});
+al("version.json").then(j=>{yaz("web","yapı "+j.v);yaz("uni",j.uni?"Yayında":"Yayında, web duyurusu kapalı")}).catch(()=>{yaz("web","okunamadı");yaz("uni","okunamadı")});
 al("unity/guncel.json").then(j=>yaz("gun",String(j.surum))).catch(()=>yaz("gun","okunamadı"));
 al("changelog.json").then(L=>{const u=$("deg");u.textContent="";for(const x of L.slice(0,5)){const l=document.createElement("li");l.textContent=x.d+" · "+x.tr;u.append(l)}}).catch(()=>yaz("deg","Okunamadı"));
 // eski panelin bu cihazda bıraktığı ayar ve anahtarlar silinir; oyunun kayıtlarına dokunmaz
